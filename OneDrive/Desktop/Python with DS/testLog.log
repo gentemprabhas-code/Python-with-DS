@@ -1,0 +1,8 @@
+2026-04-17 16:14:58,298 - INFO - App Started
+2026-04-17 16:14:58,299 - ERROR - Whatever message to be sent to the file
+2026-04-17 16:14:58,299 - ERROR - Exception Occured
+Traceback (most recent call last):
+  File "c:\Users\prabhas yadav g\OneDrive\Desktop\wipro python\day7\loggingthree.py", line 17, in <module>
+    res = 1 / 0
+          ~~^~~
+ZeroDivisionError: division by zero
